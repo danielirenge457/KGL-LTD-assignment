@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sales | KGL Groceries LTD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+<h1>Sales Management</h1>
+<p>Record and manage all customer purchases</p>
+
+<!-- SEARCH BAR FOR SALES -->
+<section class="sales-search">
+    <input type="text" placeholder="Search by Customer, Order ID, Produce, or Date" name="sales-search">
+    <button type="button">Search</button>
+</section>
+
+<!-- NEW SALE FORM -->
+<section class="record-sale">
+    <h2>Record New Sale</h2>
+
+    <form>
+
+        <div class="form-group">
+            <label>Customer Name</label>
+            <input type="text" name="customer-name" placeholder="Enter customer name">
+        </div>
+
+        <div class="form-group">
+            <label>Customer Email</label>
+            <input type="email" name="customer-email" placeholder="Enter email">
+        </div>
+
+        <div class="form-group">
+            <label>Produce Name</label>
+            <input type="text" name="produce-name" placeholder="Enter product name">
+        </div>
+
+        <div class="form-group">
+            <label>Quantity (Tons)</label>
+            <input type="number" name="quantity" placeholder="Enter quantity">
+        </div>
+
+        <div class="form-group">
+            <label>Unit Price (UGX)</label>
+            <input type="number" name="unit-price" placeholder="Enter unit price">
+        </div>
+
+        <div class="form-group">
+            <label>Total Amount Paid (UGX)</label>
+            <input type="number" name="total-amount" placeholder="Enter total paid">
+        </div>
+
+        <div class="form-group">
+            <label>Sales Agent</label>
+            <input type="text" name="sales-agent" placeholder="Enter sales agent name">
+        </div>
+
+        <div class="form-group">
+            <label>Date Purchased</label>
+            <input type="datetime-local" name="date-purchased">
+        </div>
+
+        <div class="form-group">
+            <label>Date Received by Customer</label>
+            <input type="datetime-local" name="date-received">
+        </div>
+
+        <div class="form-group">
+            <label>Customer Comment</label>
+            <textarea name="customer-comment" placeholder="Enter delivery feedback or comment"></textarea>
+        </div>
+
+        <button type="submit">Record Sale</button>
+
+    </form>
+</section>
+
+<!-- SALES HISTORY TABLE -->
+<section class="sales-history">
+    <h2>All Recorded Sales</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Customer Name</th>
+                <th>Email</th>
+                <th>Produce</th>
+                <th>Quantity</th>
+                <th>Total Amount (UGX)</th>
+                <th>Sales Agent</th>
+                <th>Date Purchased</th>
+                <th>Date Received</th>
+                <th>Customer Comment</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>#ORD-001</td>
+                <td>John Doe</td>
+                <td>john@email.com</td>
+                <td>Maize</td>
+                <td>5 Tons</td>
+                <td>UGX 2,500,000</td>
+                <td>Peter</td>
+                <td>2026-01-02 10:30 AM</td>
+                <td>2026-01-03 2:15 PM</td>
+                <td>Delivery was on time</td>
+            </tr>
+
+            <tr>
+                <td>#ORD-002</td>
+                <td>Mary Auma</td>
+                <td>mary@email.com</td>
+                <td>Beans</td>
+                <td>3 Tons</td>
+                <td>UGX 1,200,000</td>
+                <td>Peter</td>
+                <td>2026-01-05 09:00 AM</td>
+                <td>2026-01-06 11:40 AM</td>
+                <td>Good packaging</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+<a href="/Dashboard.html"> Back to the Dashboard</a>
+</body>
+<script src="/kgl.js"></script>
+</html>
